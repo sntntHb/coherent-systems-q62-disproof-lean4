@@ -1,0 +1,23 @@
+{
+  "title": "Disproof of Question 6.2 (Newstead 2022) / Conjecture 3.7 (Newstead–Teixidor i Bigas 2021) on Coherent Systems on $\\mathbf P^1$ in Lean 4",
+  "description": "Standalone pure Lean 4 (v4.36.0, Init-only, zero external imports, zero custom axioms) complete disproof of Question 6.2 in P. E. Newstead, Higher rank Brill–Noether theory and coherent systems open questions (Proyecciones Journal of Mathematics 41(2), 2022, pp. 449–480; FORM-21773) — verbatim Conjecture 3.7 of P. E. Newstead and M. Teixidor i Bigas, Coherent systems on the projective line (Quart. J. Math. 72, 2021, arXiv:2001.07114).",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2001.07114",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}

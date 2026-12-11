@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software or formalization, please cite it as below."
+title: "Disproof of Question 6.2 (Newstead 2022) / Conjecture 3.7 (Newstead–Teixidor i Bigas 2021) on Coherent Systems on $\\mathbf P^1$ in Lean 4"
+authors:
+  - family-names: Takeyama
+    given-names: Keito
+repository-code: "https://github.com/sntntHb/coherent-systems-q62-disproof-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-11"
