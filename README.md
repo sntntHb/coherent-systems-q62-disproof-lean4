@@ -4,6 +4,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![unsolved-science PR](https://img.shields.io/badge/unsolved--science-PR_%234850-purple)](https://github.com/Okidoki9903/unsolved-science/pull/4850)
 [![Verify Lean 4](https://github.com/sntntHb/coherent-systems-q62-disproof-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/coherent-systems-q62-disproof-lean4/actions/workflows/verify.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25076045.svg)](https://doi.org/10.5281/zenodo.25076045)
 
 Standalone pure Lean 4 (`v4.36.0`, `Init`-only, zero external imports, zero custom axioms) complete disproof of **Question 6.2** in P. E. Newstead, *Higher rank Brill–Noether theory and coherent systems open questions* (*Proyecciones Journal of Mathematics* 41(2), 2022, pp. 449–480; `FORM-21773`) — verbatim **Conjecture 3.7** of P. E. Newstead and M. Teixidor i Bigas, *Coherent systems on the projective line* (*Quart. J. Math.* 72, 2021, `arXiv:2001.07114`).
 
